@@ -111,7 +111,6 @@ India-Petrol-Price-Analysis/
 - Power BI Dashboard (.pbix)
 - Project Dataset (.zip)
 - Dashboard PDF Report (.pdf)
-- Project Documentation (.docx)
 
 ## Author
 
@@ -119,7 +118,7 @@ India-Petrol-Price-Analysis/
 
 Aspiring Data Analyst
 
-**Technical Skills:** SQL | Excel | Power BI | DAX | Python | Pandas
+**Technical Skills:** SQL | Excel | Power BI | DAX | Python 
 
 ---
 
